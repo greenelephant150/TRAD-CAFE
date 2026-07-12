@@ -1,12 +1,3 @@
-"""Core pattern detection modules for Simon Pullen trading system"""
-from .mw_pattern import MWPatternDetector, MWPattern
-from .head_shoulders import HeadShouldersDetector, HeadShouldersPattern
-from .neckline_detector import NecklineDetector
-from .entry_candle_analyzer import EntryCandleAnalyzer
-from .pattern_validator import PatternValidator
-
-__all__ = [
-    'MWPatternDetector', 'MWPattern',
-    'HeadShouldersDetector', 'HeadShouldersPattern',
-    'NecklineDetector', 'EntryCandleAnalyzer', 'PatternValidator'
-]
+version https://git-lfs.github.com/spec/v1
+oid sha256:2bfa6f3c35943c03c6377817d35b324b099c69b8f56bd322266307cf4e103f71
+size 517

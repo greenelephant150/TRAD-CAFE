@@ -1,18 +1,3 @@
-"""
-AI Augmentation Module for Simon Pullen Trading System
-"""
-from .ai_accelerator import AIAccelerator
-from .feature_engineering import FeatureEngineer
-from .signal_predictor import SignalPredictor
-from .model_trainer import ModelTrainer
-from .model_manager import ModelManager
-from .training_pipeline import TrainingPipeline
-
-__all__ = [
-    'AIAccelerator', 
-    'FeatureEngineer', 
-    'SignalPredictor', 
-    'ModelTrainer',
-    'ModelManager',
-    'TrainingPipeline'
-]
+version https://git-lfs.github.com/spec/v1
+oid sha256:ad9a549d0c89cb0abab34ea20eb842d9dd539ead2e475a488a22b1c598fb4b55
+size 475

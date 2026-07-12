@@ -1,31 +1,3 @@
-"""
-Sid Naiman's SID Method Trading System
-
-A complete trading system based on Sid Naiman's SID Method:
-- RSI signals (<30 oversold, >70 overbought)
-- MACD alignment confirmation
-- Stop loss at swing low/high rounded to whole numbers
-- Take profit at RSI 50
-- Position size calculator with 0.5-2% risk
-- Daily charts only
-"""
-
-"""
-AI Augmentation Module for Sid Naiman's SID Method
-"""
-
-from .ai_accelerator import AIAccelerator
-from .feature_engineering import FeatureEngineer
-from .signal_predictor import SignalPredictor
-from .model_trainer import ModelTrainer
-from .model_manager import ModelManager
-from .training_pipeline import TrainingPipeline
-
-__all__ = [
-    'AIAccelerator', 
-    'FeatureEngineer', 
-    'SignalPredictor', 
-    'ModelTrainer',
-    'ModelManager',
-    'TrainingPipeline'
-]
+version https://git-lfs.github.com/spec/v1
+oid sha256:5b3004de45dd5e9fb8ccba9504029e2dee4e0dfd42c818b799a61d46c20044c2
+size 799
